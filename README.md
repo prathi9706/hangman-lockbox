@@ -15,5 +15,5 @@ A lock that opens only when you win Hangman. ATmega328P (Arduino Uno), simulated
 2. Paste in `sketch.ino` and `diagram.json`.
 3. Add the libraries LiquidCrystal I2C, MD_MAX72XX and Servo, then start the simulation.
 
-##Simulation
+## Simulation
 Run this project in Wokwi: [Open Wokwi Simulation]https://wokwi.com/projects/480229941757411329
